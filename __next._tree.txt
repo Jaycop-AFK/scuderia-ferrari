@@ -1,0 +1,5 @@
+:HL["/scuderia-ferrari/_next/static/chunks/10gm0eir3xqcr.css","style"]
+:HL["/scuderia-ferrari/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/scuderia-ferrari/_next/static/media/ab57efd000576a30-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/scuderia-ferrari/_next/static/chunks/1q61ddqs2lqhj.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"A-B42o3XzTNOPEdnys1kh"}
